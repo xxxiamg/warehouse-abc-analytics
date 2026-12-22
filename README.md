@@ -1,3 +1,4 @@
+<img width="1283" height="400" alt="Снимок экрана 2026-12-22 в 13 28 13" src="https://github.com/user-attachments/assets/847b25de-38e8-4df0-94a5-5007be9189ac" />
 <img width="870" height="548" alt="Снимок экрана 2026-12-22 в 13 15 30" src="https://github.com/user-attachments/assets/9ebb7a66-781a-4fd9-9563-46c5cce84579" />
 # Автоматизация складской и управленческой аналитики (ABC-анализ и сигналы закупок)
 
